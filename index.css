@@ -1,0 +1,40 @@
+#Container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial,sans-serif;
+    font-weight: bold;
+}
+h1{
+    font-size: 4rem;
+    color: hsl(0, 0%, 20%);
+}
+#playerChoicesDisplay button{
+    font-size: 3rem;
+    margin: 0px 10px;
+    margin-bottom: 30px;
+    padding: 10px;
+    border-radius:50px;
+    border: none;
+    background-color: hsl(196, 100%, 50%);
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+#playerChoicesDisplay button:hover{
+ background-color: hsl(196, 100%, 70%);
+}
+ #display , #scoreBoard{
+    font-size: 2rem;
+ }
+ #result{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 4rem;
+ }
+ .greenText{
+    color: rgb(45, 174, 45);
+ }
+.redText{
+    color: red;
+}
